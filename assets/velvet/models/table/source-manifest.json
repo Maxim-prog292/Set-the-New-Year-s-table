@@ -1,0 +1,684 @@
+{
+  "collection_version": "RMI_Velvet_Interactive_Complete v02",
+  "source_collection_sha256": "7d100d10f22eed6d03f96119f24e88c89a21c05142b99fe4297c9d88640216f8",
+  "preserve_common_canvas": true,
+  "food_footprints_unchanged": true,
+  "rotation_handled_by_app": "-90 degrees in landscape, physical top = Windows left edge",
+  "files": [
+    {
+      "model": "N12",
+      "state": "base",
+      "file": "assets/velvet/models/table/table-base.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N12/PNG/N12_base.png",
+      "source_sha256": "6fe1accec72372e167b7eaa6c191c160dd42ba3a5a71e54328e15fd51816b83f",
+      "source_canvas": [
+        1575,
+        2048
+      ],
+      "canvas": [
+        1181,
+        1536
+      ],
+      "alpha_bounds": [
+        86,
+        127,
+        1095,
+        1408
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.076829,
+      "bytes": 439232
+    },
+    {
+      "model": "N13",
+      "state": "base",
+      "file": "assets/velvet/models/table/chair.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N13/PNG/N13_base.png",
+      "source_sha256": "6b83b3b03a88ce53cb6bddd8efd77e63ed70ca5e2e7a2c77a336b7fac8ce56aa",
+      "source_canvas": [
+        1408,
+        2048
+      ],
+      "canvas": [
+        352,
+        512
+      ],
+      "alpha_bounds": [
+        66,
+        44,
+        286,
+        473
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.085346,
+      "bytes": 29256
+    },
+    {
+      "model": "N14",
+      "state": "base",
+      "file": "assets/velvet/models/table/plate.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N14/PNG/N14_base.png",
+      "source_sha256": "9a6a5cc1f2b6610da9910ffcf7179b3813c6c6d9c11c662fb5344c2ab0e8b72f",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        71,
+        85,
+        441,
+        337
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.273081,
+      "bytes": 25498
+    },
+    {
+      "model": "A07",
+      "state": "linen",
+      "file": "assets/velvet/models/table/cloth-linen.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A07/PNG/A07_linen.png",
+      "source_sha256": "aa38be2d3b2785a0d6b3fa802961453bb1204967b0ef262ff385eeecf19cf4a7",
+      "source_canvas": [
+        1575,
+        2048
+      ],
+      "canvas": [
+        1181,
+        1536
+      ],
+      "alpha_bounds": [
+        86,
+        127,
+        1095,
+        1408
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.076829,
+      "bytes": 284556
+    },
+    {
+      "model": "A07",
+      "state": "burgundy",
+      "file": "assets/velvet/models/table/cloth-burgundy.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A07/PNG/A07_burgundy.png",
+      "source_sha256": "b9937b8553bbfeaf661d9ba1a939a82eadd5b1cb4eb0708c92f9f12accb9ee38",
+      "source_canvas": [
+        1575,
+        2048
+      ],
+      "canvas": [
+        1181,
+        1536
+      ],
+      "alpha_bounds": [
+        86,
+        127,
+        1095,
+        1408
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.076829,
+      "bytes": 348402
+    },
+    {
+      "model": "A07",
+      "state": "pine",
+      "file": "assets/velvet/models/table/cloth-pine.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A07/PNG/A07_pine.png",
+      "source_sha256": "f7003801aa5d49bae4dbe617843a4e45cd4d5329614c1907ad74da48bc9ff918",
+      "source_canvas": [
+        1575,
+        2048
+      ],
+      "canvas": [
+        1181,
+        1536
+      ],
+      "alpha_bounds": [
+        86,
+        127,
+        1095,
+        1408
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.076829,
+      "bytes": 396200
+    },
+    {
+      "model": "A07",
+      "state": "blue",
+      "file": "assets/velvet/models/table/cloth-blue.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A07/PNG/A07_blue.png",
+      "source_sha256": "73085ff753197e5e47fa32f7c3821baef2c8f888508792f15764a0afe9687d23",
+      "source_canvas": [
+        1575,
+        2048
+      ],
+      "canvas": [
+        1181,
+        1536
+      ],
+      "alpha_bounds": [
+        86,
+        127,
+        1095,
+        1408
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.076829,
+      "bytes": 416942
+    },
+    {
+      "model": "A07",
+      "state": "gold",
+      "file": "assets/velvet/models/table/cloth-gold.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A07/PNG/A07_gold.png",
+      "source_sha256": "fd8b086385b850d67da64af062be165d60f3de39f4810f883a14c3a0f77a4b9b",
+      "source_canvas": [
+        1575,
+        2048
+      ],
+      "canvas": [
+        1181,
+        1536
+      ],
+      "alpha_bounds": [
+        86,
+        127,
+        1095,
+        1408
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.076829,
+      "bytes": 432196
+    },
+    {
+      "model": "A07",
+      "state": "plum",
+      "file": "assets/velvet/models/table/cloth-plum.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A07/PNG/A07_plum.png",
+      "source_sha256": "e38beb6dc3f4566f36ce2bdd04e5941a8fe5e3363d4112e6baa8e9f82d8ec60d",
+      "source_canvas": [
+        1575,
+        2048
+      ],
+      "canvas": [
+        1181,
+        1536
+      ],
+      "alpha_bounds": [
+        86,
+        127,
+        1095,
+        1408
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.076829,
+      "bytes": 441732
+    },
+    {
+      "model": "N15",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-01.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N15/PNG/N15_idle.png",
+      "source_sha256": "1b871847c22385c35c8f6f4b6dee086fe6b703a29cd4c0af3bc335569646e5c1",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        71,
+        90,
+        441,
+        331
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.273081,
+      "bytes": 28684
+    },
+    {
+      "model": "N16",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-02.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N16/PNG/N16_idle.png",
+      "source_sha256": "b4c1fad59faf47806b50fa62dc12b0b77edd94723eccd30b1f3a671de9b84b9b",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        92,
+        50,
+        423,
+        390
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.184399,
+      "bytes": 38582
+    },
+    {
+      "model": "N17",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-03.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N17/PNG/N17_idle.png",
+      "source_sha256": "f0ca8e75a4af8efe7d727b57fcfa438796ed670904b7bfd01cde194f24b9e1ed",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        71,
+        52,
+        441,
+        355
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.205612,
+      "bytes": 29176
+    },
+    {
+      "model": "N18",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-04.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N18/PNG/N18_idle.png",
+      "source_sha256": "7da75f51bdff8742df8fe28913b94141c72bcc209de0d825d790b3c5883f076b",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        155,
+        53,
+        369,
+        392
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.170667,
+      "bytes": 23610
+    },
+    {
+      "model": "N19",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-05.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N19/PNG/N19_idle.png",
+      "source_sha256": "9b17f1e7610025f03da5d4cc2923283ec47fe42216469222d8ff965353c7365e",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        71,
+        71,
+        441,
+        347
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.273081,
+      "bytes": 32644
+    },
+    {
+      "model": "N20",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-06.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N20/PNG/N20_idle.png",
+      "source_sha256": "0ccb805511318cb7b679df4b70169bc8125b1bb19553cc8f243de36016c0ad93",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        39,
+        155,
+        473,
+        283
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.085346,
+      "bytes": 23470
+    },
+    {
+      "model": "N21",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-07.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N21/PNG/N21_idle.png",
+      "source_sha256": "0a84e703276458dbbb6c6ef7e6a047707085112b0b648b40300a1ce50d2af0b3",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        138,
+        36,
+        374,
+        403
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.10049,
+      "bytes": 22676
+    },
+    {
+      "model": "N22",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-08.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N22/PNG/N22_idle.png",
+      "source_sha256": "76743e0c77b4417636bb5fec9a7ac11ea294faa306d4904e297d0d960f58607f",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        164,
+        35,
+        348,
+        398
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.094526,
+      "bytes": 20798
+    },
+    {
+      "model": "N23",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-09.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N23/PNG/N23_idle.png",
+      "source_sha256": "144225662c31007f3b194c89747156592a1124de0f22b72ea7d34e1e57f87abe",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        71,
+        90,
+        441,
+        331
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.273081,
+      "bytes": 27894
+    },
+    {
+      "model": "N24",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-10.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N24/PNG/N24_idle.png",
+      "source_sha256": "88ca63039dea97b3916ed7c97aa79e4170b4d9aae8908cbfe3db32ce90d07e25",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        144,
+        38,
+        368,
+        396
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.112617,
+      "bytes": 28452
+    },
+    {
+      "model": "N25",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-11.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N25/PNG/N25_idle.png",
+      "source_sha256": "7c49ff06559543b0f06eb43c7ee101af5ae3c21ca6c94ffec6897746b3623553",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        122,
+        69,
+        389,
+        391
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.177493,
+      "bytes": 32214
+    },
+    {
+      "model": "N26",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-12.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N26/PNG/N26_idle.png",
+      "source_sha256": "196121e7a94d862a0a76f3883da2c65e591f4f10e0fecce5ec579bb701690b19",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        71,
+        90,
+        441,
+        331
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.273081,
+      "bytes": 27582
+    },
+    {
+      "model": "N27",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-13.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N27/PNG/N27_idle.png",
+      "source_sha256": "936932507c163d00a8818be592e36702c31c9b4835084d932622ed09e2d08878",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        143,
+        33,
+        372,
+        400
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.082788,
+      "bytes": 25904
+    },
+    {
+      "model": "N28",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-14.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N28/PNG/N28_idle.png",
+      "source_sha256": "5f4d19f0f15cdef44b0d4534be32f9572aa901ac261866f3e700dc48cb5305e9",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        71,
+        90,
+        441,
+        331
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.273081,
+      "bytes": 31802
+    },
+    {
+      "model": "N29",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-15.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/N29/PNG/N29_idle.png",
+      "source_sha256": "aeee187f43e29be2ac22223802c815d15a0ce74c1fe7d3019cf2760681a86bb7",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        71,
+        90,
+        441,
+        331
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.273081,
+      "bytes": 28232
+    },
+    {
+      "model": "A09",
+      "state": "idle",
+      "file": "assets/velvet/models/table/food-16.webp",
+      "source": "RMI_Velvet_Interactive_Complete/Models/A09/PNG/A09_idle.png",
+      "source_sha256": "f3c9b574fb76a89b722187617f3e609b417398b219760f020b341385647f78a5",
+      "source_canvas": [
+        2048,
+        1755
+      ],
+      "canvas": [
+        512,
+        439
+      ],
+      "alpha_bounds": [
+        65,
+        73,
+        447,
+        353
+      ],
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ],
+      "symbol_display_scale": 1.233089,
+      "bytes": 28266
+    }
+  ]
+}
